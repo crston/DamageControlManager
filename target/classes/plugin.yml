@@ -1,0 +1,17 @@
+name: DamageControlManager
+main: com.gmail.bobason01.DamageControlManager
+version: 1.0
+api-version: 1.13
+author: bobason01
+description: Applies percentage-based damage from config instead of default damage.
+
+commands:
+  damagecontrol:
+    description: Reload DamageControl configuration
+    usage: /<command> reload
+    permission: damagecontrol.reload
+
+permissions:
+  damagecontrol.reload:
+    description: Allows reloading the plugin configuration
+    default: op
